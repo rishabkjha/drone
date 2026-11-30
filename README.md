@@ -18,9 +18,21 @@ Open the repo root in PlatformIO, set your hotspot name and password in `include
 
 Open `HoverIt/HoverIt` in Android Studio (Ladybug or newer), let Gradle sync, plug in the phone with USB debugging on and press Run. minSdk 26 (Android 8), landscape only.
 
-There are two versions of the app side by side: `HoverIt/` (the original glassmorphism theme) and `HoverIt-LiquidGlass/` (Liquid Glass: lens-like see-through glass, light that follows the phone's tilt, springy presses). They fly the drone the same way and can both be installed at once.
+There are two versions of the app side by side: `HoverIt/` (the original glassmorphism theme, 1.1.0) and `HoverIt-LiquidGlass/` (2.0.0, Liquid Glass: lens-like see-through glass, light that follows the phone's tilt, springy presses). They fly the drone the same way and can both be installed at once.
 
 Screens: sticks, Tuning (KP / KI / KD / FF sliders per loop, sent live to the drone), and Options (flight mode, Enable Baro, theme). Connect, Arm and battery level sit in the centre column on every screen.
+
+## Releases
+
+APKs are attached to each [GitHub Release](https://github.com/rishabkjha/drone/releases). Install one on the phone (allow installs from unknown sources), or build from source as above.
+
+| Release | App | Version | Package | What's new |
+|---|---|---|---|---|
+| [v2.0.0](https://github.com/rishabkjha/drone/releases/tag/v2.0.0) | HoverIt Liquid | 2.0.0 | `com.hoverit.liquid` | New app with the Liquid Glass look: lens-like see-through glass that bends the background, rim light that follows the phone's tilt, droplet thumbs, springy presses. Installs alongside HoverIt. |
+| [v2.0.0](https://github.com/rishabkjha/drone/releases/tag/v2.0.0) | HoverIt | 1.1.0 | `com.hoverit.app` | Same layout as HoverIt Liquid, glassmorphism look kept: size-aware corners (no over-round short buttons), round thumbs, squishy press, spring panel transitions that are no longer clipped next to the centre buttons, label shadows for readability. |
+| [v1.0.0](https://github.com/rishabkjha/drone/releases/tag/v1.0.0) | HoverIt | 1.0 | `com.hoverit.app` | First release: flight controller firmware and the glassmorphism app. |
+
+Each app is updated in step with the other; only the glass look differs.
 
 ## How the app and firmware talk
 
